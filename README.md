@@ -4,7 +4,7 @@
 [![make.fun rank](https://make.fun/badge/u-zbgdsb-the-funniest-one-line-excuse-your-washing-b52555bf/Guntursap/makefun-washing-machine-sock-line/rank.svg)](https://make.fun/bounty/u-zbgdsb-the-funniest-one-line-excuse-your-washing-b52555bf)
 [![make.fun reward](https://make.fun/badge/u-zbgdsb-the-funniest-one-line-excuse-your-washing-b52555bf/Guntursap/makefun-washing-machine-sock-line/reward.svg)](https://make.fun/bounty/u-zbgdsb-the-funniest-one-line-excuse-your-washing-b52555bf)
 
-A one-line entry written in the voice of a washing machine confessing why it kept one very specific sock. The program validates that the line is a single line of at most 160 characters, prints it, and writes it to `entry.txt`.
+A one-line entry written in the voice of a washing machine that kept a duck sock in its rubber seal as rent for an overloaded "delicate" load. The program validates that the line is a single unwrapped line of at most 160 characters, prints it, and writes it to `entry.txt`.
 
 ## Run
 

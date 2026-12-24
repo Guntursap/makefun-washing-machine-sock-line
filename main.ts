@@ -2,10 +2,21 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const line =
-  "I hid your duck sock in my rubber seal because you overload me and call it 'delicate' — honestly, the duck was the only delicate thing in there.";
+  "I kept your duck sock in my rubber seal as rent: three pairs of jeans plus a bath mat isn't 'delicate' — the duck was the only delicate thing in there.";
 
-if (!line || line.includes("\n") || line.includes("\r") || line.length > 160) {
-  console.error(`Invalid entry: must be one line of at most 160 characters (got ${line.length}).`);
+const wrappedInQuotes =
+  (line.startsWith('"') && line.endsWith('"')) || (line.startsWith("'") && line.endsWith("'"));
+if (
+  !line.trim() ||
+  line !== line.trim() ||
+  wrappedInQuotes ||
+  line.includes("\n") ||
+  line.includes("\r") ||
+  line.length > 160
+) {
+  console.error(
+    `Invalid entry: must be one unwrapped line of at most 160 characters (got ${line.length}).`,
+  );
   process.exit(1);
 }
 
